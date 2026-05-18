@@ -1,0 +1,715 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Dissertation\\WenTime\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\studyrecords\\queries\\getstudystatisticsperiodquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\studyrecords\\queries\\getstudystatisticsperiodquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\studyplans\\commands\\updatestudyplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\studyplans\\commands\\updatestudyplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD1ADD6-066A-42A5-8ECD-056C9D53BC74}|WenTime.Infrastructure\\WenTime.Infrastructure.csproj|c:\\dissertation\\wentime\\wentime.infrastructure\\repositories\\studyplanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FD1ADD6-066A-42A5-8ECD-056C9D53BC74}|WenTime.Infrastructure\\WenTime.Infrastructure.csproj|solutionrelative:wentime.infrastructure\\repositories\\studyplanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\users\\commands\\resetuserdatacommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\users\\commands\\resetuserdatacommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD1ADD6-066A-42A5-8ECD-056C9D53BC74}|WenTime.Infrastructure\\WenTime.Infrastructure.csproj|c:\\dissertation\\wentime\\wentime.infrastructure\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FD1ADD6-066A-42A5-8ECD-056C9D53BC74}|WenTime.Infrastructure\\WenTime.Infrastructure.csproj|solutionrelative:wentime.infrastructure\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD1ADD6-066A-42A5-8ECD-056C9D53BC74}|WenTime.Infrastructure\\WenTime.Infrastructure.csproj|c:\\dissertation\\wentime\\wentime.infrastructure\\repositories\\studyrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FD1ADD6-066A-42A5-8ECD-056C9D53BC74}|WenTime.Infrastructure\\WenTime.Infrastructure.csproj|solutionrelative:wentime.infrastructure\\repositories\\studyrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|c:\\dissertation\\wentime\\wentime.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|solutionrelative:wentime.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|c:\\dissertation\\wentime\\wentime.api\\controllers\\studystatisticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|solutionrelative:wentime.api\\controllers\\studystatisticscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\studyrecords\\queries\\tomatostatisticsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\studyrecords\\queries\\tomatostatisticsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|c:\\dissertation\\wentime\\wentime.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|solutionrelative:wentime.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\studyplans\\commands\\createstudyplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\studyplans\\commands\\createstudyplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\studyplans\\commands\\deletestudyplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\studyplans\\commands\\deletestudyplancommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\studyrecords\\queries\\searchstudyrecordsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\studyrecords\\queries\\searchstudyrecordsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\studyplans\\queries\\getweeklystudyplanquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\studyplans\\queries\\getweeklystudyplanquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|c:\\dissertation\\wentime\\wentime.api\\controllers\\studyplancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|solutionrelative:wentime.api\\controllers\\studyplancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\wechatlogin\\wechatlogincommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\wechatlogin\\wechatlogincommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD1ADD6-066A-42A5-8ECD-056C9D53BC74}|WenTime.Infrastructure\\WenTime.Infrastructure.csproj|c:\\dissertation\\wentime\\wentime.infrastructure\\services\\achievementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FD1ADD6-066A-42A5-8ECD-056C9D53BC74}|WenTime.Infrastructure\\WenTime.Infrastructure.csproj|solutionrelative:wentime.infrastructure\\services\\achievementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\studyrecords\\queries\\getdailystudyrecordsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\studyrecords\\queries\\getdailystudyrecordsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|c:\\dissertation\\wentime\\wentime.api\\controllers\\studyrecordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|solutionrelative:wentime.api\\controllers\\studyrecordscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD1ADD6-066A-42A5-8ECD-056C9D53BC74}|WenTime.Infrastructure\\WenTime.Infrastructure.csproj|c:\\dissertation\\wentime\\wentime.infrastructure\\repositories\\subjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FD1ADD6-066A-42A5-8ECD-056C9D53BC74}|WenTime.Infrastructure\\WenTime.Infrastructure.csproj|solutionrelative:wentime.infrastructure\\repositories\\subjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1A17B9-286B-4668-975F-ECBEDB5CF252}|WenTime.Core\\WenTime.Core.csproj|c:\\dissertation\\wentime\\wentime.core\\models\\studyrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1A17B9-286B-4668-975F-ECBEDB5CF252}|WenTime.Core\\WenTime.Core.csproj|solutionrelative:wentime.core\\models\\studyrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\studyrecords\\commands\\createstudyrecordcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\studyrecords\\commands\\createstudyrecordcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\studyrecords\\queries\\getusertotalstudystatisticsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\studyrecords\\queries\\getusertotalstudystatisticsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\studyrecords\\queries\\getmonthlystudycalendarquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\studyrecords\\queries\\getmonthlystudycalendarquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1A17B9-286B-4668-975F-ECBEDB5CF252}|WenTime.Core\\WenTime.Core.csproj|c:\\dissertation\\wentime\\wentime.core\\models\\user2subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1A17B9-286B-4668-975F-ECBEDB5CF252}|WenTime.Core\\WenTime.Core.csproj|solutionrelative:wentime.core\\models\\user2subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\subjects\\commands\\createsubjectcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\subjects\\commands\\createsubjectcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\subjects\\commands\\adduser2subjectcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\subjects\\commands\\adduser2subjectcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1A17B9-286B-4668-975F-ECBEDB5CF252}|WenTime.Core\\WenTime.Core.csproj|c:\\dissertation\\wentime\\wentime.core\\interfaces\\repositories\\iuser2subjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1A17B9-286B-4668-975F-ECBEDB5CF252}|WenTime.Core\\WenTime.Core.csproj|solutionrelative:wentime.core\\interfaces\\repositories\\iuser2subjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD1ADD6-066A-42A5-8ECD-056C9D53BC74}|WenTime.Infrastructure\\WenTime.Infrastructure.csproj|c:\\dissertation\\wentime\\wentime.infrastructure\\repositories\\user2subjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FD1ADD6-066A-42A5-8ECD-056C9D53BC74}|WenTime.Infrastructure\\WenTime.Infrastructure.csproj|solutionrelative:wentime.infrastructure\\repositories\\user2subjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1A17B9-286B-4668-975F-ECBEDB5CF252}|WenTime.Core\\WenTime.Core.csproj|c:\\dissertation\\wentime\\wentime.core\\models\\userbadge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1A17B9-286B-4668-975F-ECBEDB5CF252}|WenTime.Core\\WenTime.Core.csproj|solutionrelative:wentime.core\\models\\userbadge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1A17B9-286B-4668-975F-ECBEDB5CF252}|WenTime.Core\\WenTime.Core.csproj|c:\\dissertation\\wentime\\wentime.core\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1A17B9-286B-4668-975F-ECBEDB5CF252}|WenTime.Core\\WenTime.Core.csproj|solutionrelative:wentime.core\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|c:\\dissertation\\wentime\\wentime.api\\controllers\\subjectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|solutionrelative:wentime.api\\controllers\\subjectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\subjects\\commands\\deletesubjectcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\subjects\\commands\\deletesubjectcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1A17B9-286B-4668-975F-ECBEDB5CF252}|WenTime.Core\\WenTime.Core.csproj|c:\\dissertation\\wentime\\wentime.core\\interfaces\\repositories\\iuserbadgerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1A17B9-286B-4668-975F-ECBEDB5CF252}|WenTime.Core\\WenTime.Core.csproj|solutionrelative:wentime.core\\interfaces\\repositories\\iuserbadgerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\subjects\\queries\\getsubjectsbyuseridquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\subjects\\queries\\getsubjectsbyuseridquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\subjects\\commands\\createsubjectcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\subjects\\commands\\createsubjectcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\studyplans\\queries\\getstudyplanbyuseridquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\studyplans\\queries\\getstudyplanbyuseridquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\subjects\\commands\\updatesubjectcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\subjects\\commands\\updatesubjectcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\dtos\\dailystudysummarybean.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\dtos\\dailystudysummarybean.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\dtos\\tomotastatisticsbean.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\dtos\\tomotastatisticsbean.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\dtos\\studyrecordsearchresultbean.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\dtos\\studyrecordsearchresultbean.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|c:\\dissertation\\wentime\\wentime.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C22911D-5878-4B42-B2D8-313938948F1E}|WenTime.Api\\WenTime.Api.csproj|solutionrelative:wentime.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|c:\\dissertation\\wentime\\wentime.application\\users\\commands\\createcommandhandler .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDBE42C0-870F-4242-9E9F-9AF2C18A4A6B}|WenTime.Application\\WenTime.Application.csproj|solutionrelative:wentime.application\\users\\commands\\createcommandhandler .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateStudyPlanCommand.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyPlans\\Commands\\UpdateStudyPlanCommand.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\StudyPlans\\Commands\\UpdateStudyPlanCommand.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyPlans\\Commands\\UpdateStudyPlanCommand.cs",
+              "RelativeToolTip": "WenTime.Application\\StudyPlans\\Commands\\UpdateStudyPlanCommand.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAUwFcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T07:08:15.288Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ResetUserDataCommandHandler.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\Users\\Commands\\ResetUserDataCommandHandler.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\Users\\Commands\\ResetUserDataCommandHandler.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\Users\\Commands\\ResetUserDataCommandHandler.cs",
+              "RelativeToolTip": "WenTime.Application\\Users\\Commands\\ResetUserDataCommandHandler.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowFgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T07:36:14.582Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AchievementService.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Infrastructure\\Services\\AchievementService.cs",
+              "RelativeDocumentMoniker": "WenTime.Infrastructure\\Services\\AchievementService.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Infrastructure\\Services\\AchievementService.cs",
+              "RelativeToolTip": "WenTime.Infrastructure\\Services\\AchievementService.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAAAHYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T10:31:21.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StudyRecord.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Core\\Models\\StudyRecord.cs",
+              "RelativeDocumentMoniker": "WenTime.Core\\Models\\StudyRecord.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Core\\Models\\StudyRecord.cs",
+              "RelativeToolTip": "WenTime.Core\\Models\\StudyRecord.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIA7wBgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T01:05:36.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudyPlanRepository.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Infrastructure\\Repositories\\StudyPlanRepository.cs",
+              "RelativeDocumentMoniker": "WenTime.Infrastructure\\Repositories\\StudyPlanRepository.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Infrastructure\\Repositories\\StudyPlanRepository.cs",
+              "RelativeToolTip": "WenTime.Infrastructure\\Repositories\\StudyPlanRepository.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAIAwwD0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T01:00:13.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CreateStudyRecordCommandHandler.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Commands\\CreateStudyRecordCommandHandler.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\StudyRecords\\Commands\\CreateStudyRecordCommandHandler.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Commands\\CreateStudyRecordCommandHandler.cs",
+              "RelativeToolTip": "WenTime.Application\\StudyRecords\\Commands\\CreateStudyRecordCommandHandler.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T00:58:46.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StudyRecordsController.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\StudyRecordsController.cs",
+              "RelativeDocumentMoniker": "WenTime.Api\\Controllers\\StudyRecordsController.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\StudyRecordsController.cs",
+              "RelativeToolTip": "WenTime.Api\\Controllers\\StudyRecordsController.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAAMcAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T00:56:42.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GetDailyStudyRecordsQuery.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Queries\\GetDailyStudyRecordsQuery.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\StudyRecords\\Queries\\GetDailyStudyRecordsQuery.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Queries\\GetDailyStudyRecordsQuery.cs",
+              "RelativeToolTip": "WenTime.Application\\StudyRecords\\Queries\\GetDailyStudyRecordsQuery.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAHoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T00:54:24.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TomatoStatisticsQuery.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Queries\\TomatoStatisticsQuery.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\StudyRecords\\Queries\\TomatoStatisticsQuery.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Queries\\TomatoStatisticsQuery.cs",
+              "RelativeToolTip": "WenTime.Application\\StudyRecords\\Queries\\TomatoStatisticsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T00:53:39.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SearchStudyRecordsQuery.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Queries\\SearchStudyRecordsQuery.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\StudyRecords\\Queries\\SearchStudyRecordsQuery.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Queries\\SearchStudyRecordsQuery.cs",
+              "RelativeToolTip": "WenTime.Application\\StudyRecords\\Queries\\SearchStudyRecordsQuery.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAADwv3wAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T00:53:37.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetStudyStatisticsPeriodQuery.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Queries\\GetStudyStatisticsPeriodQuery.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\StudyRecords\\Queries\\GetStudyStatisticsPeriodQuery.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Queries\\GetStudyStatisticsPeriodQuery.cs",
+              "RelativeToolTip": "WenTime.Application\\StudyRecords\\Queries\\GetStudyStatisticsPeriodQuery.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAiwHcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T00:52:47.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GetMonthlyStudyCalendarQuery.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Queries\\GetMonthlyStudyCalendarQuery.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\StudyRecords\\Queries\\GetMonthlyStudyCalendarQuery.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Queries\\GetMonthlyStudyCalendarQuery.cs",
+              "RelativeToolTip": "WenTime.Application\\StudyRecords\\Queries\\GetMonthlyStudyCalendarQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T00:52:07.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AddUser2SubjectCommand.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\Subjects\\Commands\\AddUser2SubjectCommand.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\Subjects\\Commands\\AddUser2SubjectCommand.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\Subjects\\Commands\\AddUser2SubjectCommand.cs",
+              "RelativeToolTip": "WenTime.Application\\Subjects\\Commands\\AddUser2SubjectCommand.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAE8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T13:47:21.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Infrastructure\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "WenTime.Infrastructure\\Repositories\\BaseRepository.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Infrastructure\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "WenTime.Infrastructure\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADgvygAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T13:40:59.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserBadge.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Core\\Models\\UserBadge.cs",
+              "RelativeDocumentMoniker": "WenTime.Core\\Models\\UserBadge.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Core\\Models\\UserBadge.cs",
+              "RelativeToolTip": "WenTime.Core\\Models\\UserBadge.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T13:39:59.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Core\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "WenTime.Core\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Core\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "WenTime.Core\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T13:39:05.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "User2Subject.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Core\\Models\\User2Subject.cs",
+              "RelativeDocumentMoniker": "WenTime.Core\\Models\\User2Subject.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Core\\Models\\User2Subject.cs",
+              "RelativeToolTip": "WenTime.Core\\Models\\User2Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T13:36:32.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GetWeeklyStudyPlanQuery.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyPlans\\Queries\\GetWeeklyStudyPlanQuery.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\StudyPlans\\Queries\\GetWeeklyStudyPlanQuery.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyPlans\\Queries\\GetWeeklyStudyPlanQuery.cs",
+              "RelativeToolTip": "WenTime.Application\\StudyPlans\\Queries\\GetWeeklyStudyPlanQuery.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAqwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T13:33:54.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IUserBadgeRepository.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Core\\Interfaces\\Repositories\\IUserBadgeRepository.cs",
+              "RelativeDocumentMoniker": "WenTime.Core\\Interfaces\\Repositories\\IUserBadgeRepository.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Core\\Interfaces\\Repositories\\IUserBadgeRepository.cs",
+              "RelativeToolTip": "WenTime.Core\\Interfaces\\Repositories\\IUserBadgeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T10:42:07.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IUser2SubjectRepository.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Core\\Interfaces\\Repositories\\IUser2SubjectRepository.cs",
+              "RelativeDocumentMoniker": "WenTime.Core\\Interfaces\\Repositories\\IUser2SubjectRepository.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Core\\Interfaces\\Repositories\\IUser2SubjectRepository.cs",
+              "RelativeToolTip": "WenTime.Core\\Interfaces\\Repositories\\IUser2SubjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T10:42:06.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "User2SubjectRepository.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Infrastructure\\Repositories\\User2SubjectRepository.cs",
+              "RelativeDocumentMoniker": "WenTime.Infrastructure\\Repositories\\User2SubjectRepository.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Infrastructure\\Repositories\\User2SubjectRepository.cs",
+              "RelativeToolTip": "WenTime.Infrastructure\\Repositories\\User2SubjectRepository.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAmwEMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T10:41:53.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DeleteSubjectCommand.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\Subjects\\Commands\\DeleteSubjectCommand.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\Subjects\\Commands\\DeleteSubjectCommand.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\Subjects\\Commands\\DeleteSubjectCommand.cs",
+              "RelativeToolTip": "WenTime.Application\\Subjects\\Commands\\DeleteSubjectCommand.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAcwFkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T08:35:08.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GetSubjectsByUserIdQuery.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\Subjects\\Queries\\GetSubjectsByUserIdQuery.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\Subjects\\Queries\\GetSubjectsByUserIdQuery.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\Subjects\\Queries\\GetSubjectsByUserIdQuery.cs",
+              "RelativeToolTip": "WenTime.Application\\Subjects\\Queries\\GetSubjectsByUserIdQuery.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIAwwBwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T08:32:46.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SubjectRepository.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Infrastructure\\Repositories\\SubjectRepository.cs",
+              "RelativeDocumentMoniker": "WenTime.Infrastructure\\Repositories\\SubjectRepository.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Infrastructure\\Repositories\\SubjectRepository.cs",
+              "RelativeToolTip": "WenTime.Infrastructure\\Repositories\\SubjectRepository.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAiwE8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T07:25:29.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StudyPlanController.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\StudyPlanController.cs",
+              "RelativeDocumentMoniker": "WenTime.Api\\Controllers\\StudyPlanController.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\StudyPlanController.cs",
+              "RelativeToolTip": "WenTime.Api\\Controllers\\StudyPlanController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAowDQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T07:16:28.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DeleteStudyPlanCommand.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyPlans\\Commands\\DeleteStudyPlanCommand.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\StudyPlans\\Commands\\DeleteStudyPlanCommand.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyPlans\\Commands\\DeleteStudyPlanCommand.cs",
+              "RelativeToolTip": "WenTime.Application\\StudyPlans\\Commands\\DeleteStudyPlanCommand.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwD8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T07:11:02.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UpdateSubjectCommand.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\Subjects\\Commands\\UpdateSubjectCommand.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\Subjects\\Commands\\UpdateSubjectCommand.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\Subjects\\Commands\\UpdateSubjectCommand.cs",
+              "RelativeToolTip": "WenTime.Application\\Subjects\\Commands\\UpdateSubjectCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvzAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T07:08:41.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateStudyPlanCommand.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyPlans\\Commands\\CreateStudyPlanCommand.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\StudyPlans\\Commands\\CreateStudyPlanCommand.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyPlans\\Commands\\CreateStudyPlanCommand.cs",
+              "RelativeToolTip": "WenTime.Application\\StudyPlans\\Commands\\CreateStudyPlanCommand.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAA7wCoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T07:01:38.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateSubjectCommandHandler.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\Subjects\\Commands\\CreateSubjectCommandHandler.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\Subjects\\Commands\\CreateSubjectCommandHandler.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\Subjects\\Commands\\CreateSubjectCommandHandler.cs",
+              "RelativeToolTip": "WenTime.Application\\Subjects\\Commands\\CreateSubjectCommandHandler.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAhwFoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T07:01:22.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CreateSubjectCommand.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\Subjects\\Commands\\CreateSubjectCommand.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\Subjects\\Commands\\CreateSubjectCommand.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\Subjects\\Commands\\CreateSubjectCommand.cs",
+              "RelativeToolTip": "WenTime.Application\\Subjects\\Commands\\CreateSubjectCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T07:00:51.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SubjectController.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\SubjectController.cs",
+              "RelativeDocumentMoniker": "WenTime.Api\\Controllers\\SubjectController.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\SubjectController.cs",
+              "RelativeToolTip": "WenTime.Api\\Controllers\\SubjectController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAywB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T07:00:40.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "StudyRecordSearchResultBean.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\DTOS\\StudyRecordSearchResultBean.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\DTOS\\StudyRecordSearchResultBean.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\DTOS\\StudyRecordSearchResultBean.cs",
+              "RelativeToolTip": "WenTime.Application\\DTOS\\StudyRecordSearchResultBean.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T06:19:19.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TomotaStatisticsBean.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\DTOS\\TomotaStatisticsBean.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\DTOS\\TomotaStatisticsBean.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\DTOS\\TomotaStatisticsBean.cs",
+              "RelativeToolTip": "WenTime.Application\\DTOS\\TomotaStatisticsBean.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T06:11:35.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DailyStudySummaryBean.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\DTOS\\DailyStudySummaryBean.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\DTOS\\DailyStudySummaryBean.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\DTOS\\DailyStudySummaryBean.cs",
+              "RelativeToolTip": "WenTime.Application\\DTOS\\DailyStudySummaryBean.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwDMAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T05:59:12.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudyRecordRepository.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Infrastructure\\Repositories\\StudyRecordRepository.cs",
+              "RelativeDocumentMoniker": "WenTime.Infrastructure\\Repositories\\StudyRecordRepository.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Infrastructure\\Repositories\\StudyRecordRepository.cs",
+              "RelativeToolTip": "WenTime.Infrastructure\\Repositories\\StudyRecordRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMBAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T05:52:20.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "GetStudyPlanByUserIdQuery.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyPlans\\Queries\\GetStudyPlanByUserIdQuery.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\StudyPlans\\Queries\\GetStudyPlanByUserIdQuery.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyPlans\\Queries\\GetStudyPlanByUserIdQuery.cs",
+              "RelativeToolTip": "WenTime.Application\\StudyPlans\\Queries\\GetStudyPlanByUserIdQuery.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAjwEwAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T02:42:37.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudyStatisticsController.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\StudyStatisticsController.cs",
+              "RelativeDocumentMoniker": "WenTime.Api\\Controllers\\StudyStatisticsController.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\StudyStatisticsController.cs",
+              "RelativeToolTip": "WenTime.Api\\Controllers\\StudyStatisticsController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAmwJwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T05:46:15.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GetUserTotalStudyStatisticsQuery.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Queries\\GetUserTotalStudyStatisticsQuery.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\StudyRecords\\Queries\\GetUserTotalStudyStatisticsQuery.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\StudyRecords\\Queries\\GetUserTotalStudyStatisticsQuery.cs",
+              "RelativeToolTip": "WenTime.Application\\StudyRecords\\Queries\\GetUserTotalStudyStatisticsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T05:46:03.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WeChatLoginCommandHandler.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\WeChatLogin\\WeChatLoginCommandHandler.cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\WeChatLogin\\WeChatLoginCommandHandler.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\WeChatLogin\\WeChatLoginCommandHandler.cs",
+              "RelativeToolTip": "WenTime.Application\\WeChatLogin\\WeChatLoginCommandHandler.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwE0AAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T03:36:46.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "WenTime.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "WenTime.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T03:36:25.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CreateCommandHandler .cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Application\\Users\\Commands\\CreateCommandHandler .cs",
+              "RelativeDocumentMoniker": "WenTime.Application\\Users\\Commands\\CreateCommandHandler .cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Application\\Users\\Commands\\CreateCommandHandler .cs",
+              "RelativeToolTip": "WenTime.Application\\Users\\Commands\\CreateCommandHandler .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T03:36:20.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "WenTime.Api\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "WenTime.Api\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T02:42:51.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "WenTime.Api\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Dissertation\\WenTime\\WenTime.Api\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "WenTime.Api\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAcwLMAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T02:41:10.72Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

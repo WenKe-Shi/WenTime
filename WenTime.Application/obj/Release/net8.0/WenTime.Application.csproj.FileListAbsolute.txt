@@ -1,0 +1,15 @@
+C:\Dissertation\WenTime\WenTime.Application\bin\Release\net8.0\WenTime.Application.deps.json
+C:\Dissertation\WenTime\WenTime.Application\bin\Release\net8.0\WenTime.Application.dll
+C:\Dissertation\WenTime\WenTime.Application\bin\Release\net8.0\WenTime.Application.pdb
+C:\Dissertation\WenTime\WenTime.Application\bin\Release\net8.0\WenTime.Core.dll
+C:\Dissertation\WenTime\WenTime.Application\bin\Release\net8.0\WenTime.Core.pdb
+C:\Dissertation\WenTime\WenTime.Application\obj\Release\net8.0\WenTime.Application.csproj.AssemblyReference.cache
+C:\Dissertation\WenTime\WenTime.Application\obj\Release\net8.0\WenTime.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dissertation\WenTime\WenTime.Application\obj\Release\net8.0\WenTime.Application.AssemblyInfoInputs.cache
+C:\Dissertation\WenTime\WenTime.Application\obj\Release\net8.0\WenTime.Application.AssemblyInfo.cs
+C:\Dissertation\WenTime\WenTime.Application\obj\Release\net8.0\WenTime.Application.csproj.CoreCompileInputs.cache
+C:\Dissertation\WenTime\WenTime.Application\obj\Release\net8.0\WenTime..3C45DB5E.Up2Date
+C:\Dissertation\WenTime\WenTime.Application\obj\Release\net8.0\WenTime.Application.dll
+C:\Dissertation\WenTime\WenTime.Application\obj\Release\net8.0\refint\WenTime.Application.dll
+C:\Dissertation\WenTime\WenTime.Application\obj\Release\net8.0\WenTime.Application.pdb
+C:\Dissertation\WenTime\WenTime.Application\obj\Release\net8.0\ref\WenTime.Application.dll

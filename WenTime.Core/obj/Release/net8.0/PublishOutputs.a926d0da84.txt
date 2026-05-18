@@ -1,0 +1,3 @@
+C:\Dissertation\WenTime\WenTime.Core\bin\Release\net8.0\publish\WenTime.Core.dll
+C:\Dissertation\WenTime\WenTime.Core\bin\Release\net8.0\publish\WenTime.Core.deps.json
+C:\Dissertation\WenTime\WenTime.Core\bin\Release\net8.0\publish\WenTime.Core.pdb

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="IIS Web Application Name" description="" value="wen_ws" tags="IisApp">
+    <parameterEntry kind="ProviderPath" scope="IisApp" match="^C:\\Dissertation\\WenTime\\WenTime\.Api\\obj\\Release\\net8\.0\\PubTmp\\Out\\$" />
+  </parameter>
+  <parameter name="WenTime.Infrastructure.AppDbContext" description="" value="Server=localhost;Database=WenTimeDB;User Id=wenUser;Password=Passw0rd;Trusted_Connection=True;;TrustServerCertificate=True;" tags="dbfullsql">
+    <parameterEntry kind="ProviderPath" scope="dbfullsql" match="^C:\\Dissertation\\WenTime\\WenTime\.Api\\obj\\Release\\net8\.0\\PubTmp\\EFSQLScripts\\WenTime\.Infrastructure\.AppDbContext\.sql$" />
+  </parameter>
+</parameters>

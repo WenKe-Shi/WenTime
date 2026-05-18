@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword />
+    <History>False|2025-04-09T09:53:04.4468228Z||;False|2025-04-09T17:48:20.1396571+08:00||;True|2025-04-08T17:31:50.7346309+08:00||;False|2025-04-08T14:23:39.5553806+08:00||;True|2025-04-08T13:25:33.2793852+08:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="DefaultConnection">
+      <Value>Server=localhost%3bDatabase=WenTimeDB%3bUser Id=wenUser%3bPassword=Passw0rd%3bTrusted_Connection=True%3b%3bTrustServerCertificate=True%3b</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+  <ItemGroup>
+    <EFMigrations Include="WenTime.Infrastructure.AppDbContext">
+      <Value>Server=localhost%3bDatabase=WenTimeDB%3bUser Id=wenUser%3bPassword=Passw0rd%3bTrusted_Connection=True%3b%3bTrustServerCertificate=True%3b</Value>
+    </EFMigrations>
+  </ItemGroup>
+</Project>
